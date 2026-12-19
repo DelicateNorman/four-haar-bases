@@ -1,0 +1,20 @@
+0 quadrature discrepancy 2.22e-16 energy ratio 1.120198307
+0.25 quadrature discrepancy 3.33e-16 energy ratio 1.127575351
+1.0 quadrature discrepancy 2.22e-16 energy ratio 1.211137018
+2.0 quadrature discrepancy 8.88e-16 energy ratio 1.299527902
+4.0 quadrature discrepancy 7.11e-15 energy ratio 1.326145817
+8.0 quadrature discrepancy 8.88e-16 energy ratio 1.331583304
+17.0 quadrature discrepancy 5.68e-14 energy ratio 1.332948197
+512 1 max amplitude distance 0.5563959
+512 2 max amplitude distance 0.4801942
+512 3 max amplitude distance 0.4314806
+512 4 max amplitude distance 0.4024109
+512 5 max amplitude distance 0.3613608
+512 6 max amplitude distance 0.3388589
+512 7 max amplitude distance 0.3205924
+512 8 max amplitude distance 0.3168080
+512 9 max amplitude distance 0.3081635
+rejected settings
+rejected inputs
+rejected outputs
+rejected distance
